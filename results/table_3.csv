@@ -1,0 +1,7 @@
+crop_id,pilot_year,expansion_year,product_table_year,reference_year,transition_years
+soybean,2008,2011,2011,2007,3
+onion,2009,2012,2011,2008,3
+sweet_potato,2009,2012,2012,2008,3
+corn,2009,2012,2012,2008,3
+garlic,2010,2013,2012,2009,3
+red_pepper,2008,2014,2014,2007,6
